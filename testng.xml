@@ -5,4 +5,9 @@
             <class name="com.framework.tests.ui.LoginTest"/>
         </classes>
     </test>
+    <test name="API Smoke Tests">
+        <classes>
+            <class name="com.framework.tests.api.BasicApiTest"/>
+        </classes>
+    </test>
 </suite>
