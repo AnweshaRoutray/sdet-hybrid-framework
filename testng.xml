@@ -12,4 +12,9 @@
             <class name="com.framework.tests.api.PojoApiTest"/>
         </classes>
     </test>
+    <test name="Hybrid Tests">
+        <classes>
+            <class name="com.framework.tests.hybrid.ProductHybridTest"/>
+        </classes>
+    </test>
 </suite>

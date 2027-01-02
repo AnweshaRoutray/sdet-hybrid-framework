@@ -12,7 +12,7 @@ public class ApiClient {
     public static RequestSpecification getBaseSpec() {
         return new RequestSpecBuilder()
                 .setBaseUri(ConfigManager.get("api.base.url"))
-                .setContentType(ContentType.JSON)
+//                .setContentType(ContentType.JSON)
                 .setAccept(ContentType.JSON)
                 .log(LogDetail.URI) // Prints the URL in the console for easy debugging
                 .build();
