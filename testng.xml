@@ -9,6 +9,7 @@
         <classes>
             <class name="com.framework.tests.api.BasicApiTest"/>
             <class name="com.framework.tests.api.ApiClientTest"/>
+            <class name="com.framework.tests.api.PojoApiTest"/>
         </classes>
     </test>
 </suite>
