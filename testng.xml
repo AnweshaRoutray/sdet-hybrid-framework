@@ -8,6 +8,7 @@
     <test name="API Smoke Tests">
         <classes>
             <class name="com.framework.tests.api.BasicApiTest"/>
+            <class name="com.framework.tests.api.ApiClientTest"/>
         </classes>
     </test>
 </suite>
